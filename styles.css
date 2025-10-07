@@ -1,0 +1,246 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===== Corpo ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #29011a;
+  color: #fbfafa;
+  scroll-behavior: smooth;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #ffffff;
+  box-shadow: 0 2px 10px rgba(4, 246, 32, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #d1065e;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #f804bb;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #2ce91e;
+}
+
+/* ===== Hero ===== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px 80px;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 50%;
+  animation: aparecer 1s ease-in;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero-text span {
+  color: #f6026c;
+}
+
+.hero-text h2 {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin: 10px 0 20px;
+  color: #ff4081;
+}
+
+.hero-text p {
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: linear-gradient(135deg, #ff85a2, #ff4081);
+  color: #fdfdfc;
+  padding: 12px 35px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #ff5b9d, #e91e63);
+}
+
+/* ===== Imagem de Perfil ===== */
+.hero-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-img img {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #f705b2;
+  box-shadow: 0 8px 25px rgba(255, 105, 180, 0.3);
+  transition: transform 0.3s;
+}
+
+.hero-img img:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Seções ===== */
+section {
+  padding: 80px 100px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #e91e63;
+}
+
+p {
+  color: #f7f4f4;
+}
+
+/* ===== Projetos ===== */
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #f10d8b;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(254, 253, 254, 0.967);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(229, 3, 116, 0.923);
+}
+
+/* ===== Serviços ===== */
+.service-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.service-card {
+  background: #fa049c;
+  width: 280px;
+  border-radius: 15px;
+  padding: 30px 20px;
+  box-shadow: 0 3px 10px rgba(246, 2, 173, 0.963);
+  transition: 0.3s;
+}
+
+.service-card i {
+  font-size: 2rem;
+  color: #e91e63;
+  margin-bottom: 15px;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(8, 241, 4, 0.3);
+}
+
+/* ===== Contato ===== */
+.socials {
+  margin-top: 20px;
+}
+
+.socials a {
+  color: #e91e63;
+  font-size: 1.7rem;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #ff4081;
+  transform: scale(1.1);
+}
+
+/* ===== Rodapé ===== */
+footer {
+  background: #f6014b;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #f30751;
+}
+
+/* ===== Animações ===== */
+@keyframes aparecer {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Responsivo ===== */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .hero-text, .hero-img {
+    max-width: 100%;
+  }
+  .hero-img img {
+    margin-bottom: 30px;
+  }
+}
+img {
+  width: 150px;        /* ou o tamanho que preferir */
+  height: 150px;       /* certifique-se de que seja igual à largura */
+  object-fit: cover;   /* garante que a imagem se encaixe bem */
+  border-radius: 300%;  /* transforma em círculo */
+  border: 2px solid #fff; /* opcional: borda branca */
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); /* opcional: sombra */
+}
